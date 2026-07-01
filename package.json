@@ -1,0 +1,16 @@
+{
+  "name": "express-assignment",
+  "version": "1.0.0",
+  "description": "Express server assignment with params/query/body routes and inbuilt, third-party, custom middleware",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "morgan": "^1.11.0"
+  }
+}
